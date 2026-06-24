@@ -1,0 +1,11 @@
+# Cross-platform: polars-lts-cpu runs on older CPUs / VMs / x86-under-Rosetta
+# (the default `polars` wheel requires AVX2 and hard-crashes on those).
+polars-lts-cpu==1.33.1
+
+SQLAlchemy>=2.0,<2.1
+alembic>=1.13
+# [binary] ships prebuilt wheels so no local libpq / compiler is needed.
+psycopg[binary]>=3.1
+python-dotenv>=1.0
+
+pytest>=8.0
